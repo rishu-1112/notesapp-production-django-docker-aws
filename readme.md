@@ -69,7 +69,6 @@ Client (Browser)
 ✔ Gunicorn production server
 ✔ Nginx reverse proxy
 ✔ Emoji support (utf8mb4 fix)
-✔ Health checks for services
 ✔ Production-ready deployment
 
 ---
